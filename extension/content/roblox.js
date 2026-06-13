@@ -1,5 +1,9 @@
 function update() {
 
+    const platformName =
+        location.hostname.includes("roblox") ? "Roblox" :
+        "OpenPresence";
+
     const title =
         document.querySelector(
             "h1"
@@ -15,10 +19,6 @@ function update() {
     if (!title) return;
 
     function updatePresence(location, title) {
-
-    const platformName =
-        location.hostname.includes("roblox") ? "Roblox" :
-        "OpenPresence";
 
     sendPresence({
         details: platformName,

@@ -2,8 +2,6 @@ function update() {
 
     const platformName =
         location.hostname.includes("youtube") ? "YouTube" :
-        location.hostname.includes("roblox") ? "Roblox" :
-        location.hostname.includes("cineby") ? "Cineby" :
         "OpenPresence";
 
     const video =
