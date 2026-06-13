@@ -1,0 +1,77 @@
+{
+  "manifest_version": 3,
+  "name": "OPpresence",
+  "version": "2.0.0",
+
+  "permissions": [
+    "tabs"
+  ],
+
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://*.roblox.com/*",
+    "*://*.cineby.at/*",
+    "*://*.cineby.sc/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "content_scripts": [
+
+    {
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": [
+        "content/utils.js",
+        "content/youtube.js"
+      ]
+    },
+
+    {
+      "matches": [
+        "*://*.roblox.com/games/*"
+      ],
+      "js": [
+        "content/utils.js",
+        "content/roblox.js"
+      ]
+    },
+
+    {
+      "matches": [
+        "*://*.cineby.at/movie/*",
+        "*://*.cineby.sc/movie/*"
+      ],
+      "js": [
+        "content/utils.js",
+        "content/cineby-movie.js"
+      ]
+    },
+
+    {
+      "matches": [
+        "*://*.cineby.at/tv/*",
+        "*://*.cineby.sc/tv/*"
+      ],
+      "js": [
+        "content/utils.js",
+        "content/cineby-tv.js"
+      ]
+    },
+
+    {
+      "matches": [
+        "*://*.cineby.at/anime/*",
+        "*://*.cineby.sc/anime/*"
+      ],
+      "js": [
+        "content/utils.js",
+        "content/cineby-anime.js"
+      ]
+    }
+
+  ]
+}

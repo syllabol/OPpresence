@@ -19,19 +19,6 @@ const rpc =
 let ready =
     false;
 
-const platformName =
-    location.hostname.includes("youtube") ? "YouTube" :
-    location.hostname.includes("roblox") ? "Roblox" :
-    location.hostname.includes("cineby") ? "Cineby" :
-    "OpenPresence";
-
-sendPresence({
-    details: platformName,
-    state: title,
-    largeImageKey: platformName.toLowerCase(),
-    largeImageText: platformName
-});
-
 rpc.on(
     "ready",
     () => {
